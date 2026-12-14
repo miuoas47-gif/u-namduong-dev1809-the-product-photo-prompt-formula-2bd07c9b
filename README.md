@@ -1,39 +1,24 @@
 # The Product Photo Prompt Formula
 
-[![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-[![live rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/miuoas47-gif/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-[![live reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/miuoas47-gif/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![make.fun · u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/miuoas47-gif/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/miuoas47-gif/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
 
-A free [make.fun](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b) bounty entry: a reusable product-photo prompt formula, with a worked example, for generating consistent, sellable product imagery with an image model.
+A reusable fill-in AI image prompt formula, plus one filled example, for turning any small product into a studio-quality e-commerce photo. The example mirrors the formula slot for slot — product, background, angle, lighting, lens, style, and shadow — so swapping in a new product takes only a word or two per slot.
 
-## What it does
+## Entry text
 
-`main.py` is a small, dependency-free Python program (standard library only). When run, it writes a reusable product-photo prompt formula plus a concrete example to `entry.txt` inside the directory named by the `MAKEFUN_OUTPUT_DIR` environment variable (falling back to the current directory when that variable is not set).
-
-The formula breaks a good product-photo prompt into its reusable parts — subject and materials, setting and surface, lighting, camera angle and lens feel, composition and negative space, color palette, and style/quality cues — so you can swap in any product and get a coherent, on-brand shot brief every time, instead of starting from a blank prompt. The included example shows the formula filled in end to end, ready to copy, adapt, and paste into your image tool of choice.
-
-## Run it
-
-Requires Python 3. No third-party packages.
-
-```bash
-# Write entry.txt to a chosen output directory
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
-cat /tmp/out/entry.txt
-
-# Or simply run it in place
-python3 main.py
-cat entry.txt
+```text
+FORMULA: Studio photo of [PRODUCT: color+material+detail], centered on [BACKGROUND], [ANGLE], lit by [LIGHTING: key+fill], shot on [LENS: mm+f-stop], [STYLE] style, [SHADOW], true color, sharp throughout, no text, props, hands, or watermark, square crop.
+EXAMPLE: Studio photo of matte sage steel bottle with brushed cap, centered on seamless warm-white backdrop, eye-level three-quarter view, lit by big softbox left plus white fill card right and soft rim light, shot on 85mm lens at f/8, clean minimal catalog style, soft shadow below with faint floor reflection, true color, sharp throughout, no text, props, hands, or watermark, square crop.
 ```
 
-## Entry details
+## Run
 
-- Bounty: [The Product Photo Prompt Formula](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-- Entry file: `main.py`
-- Output: `$MAKEFUN_OUTPUT_DIR/entry.txt`
+```sh
+python3 main.py
+```
 
-New to make.fun? Join with this referral link: https://make.fun/r/6gvkzysc
+No arguments needed. The program prints the entry text to stdout and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` if that environment variable is set, otherwise to `/output/entry.txt` if writable, otherwise to `./entry.txt`. Output is deterministic and byte-identical across runs.
 
-## License
-
-MIT. See `LICENSE` in this repository. You are free to use, copy, modify, and share this entry, with attribution appreciated.
+Built for [make.fun](https://make.fun/r/6gvkzysc).
